@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Daftar Keinginan (Wishlist)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header-pink">
+    <h1>Wishlist Keinginan</h1>
+</header>
+
+<main class="container">
+
+    <section class="input-section card">
+        <h2>Tambah Wishlist</h2>
+
+        <form id="inputWishlist">
+            <div class="input-group">
+                <label for="wishlistTitle">Wishlist</label>
+                <input type="text" id="wishlistTitle" required>
+            </div>
+
+            <div class="input-group">
+                <label for="wishlistNote">Keterangan</label>
+                <input type="text" id="wishlistNote" required>
+            </div>
+
+            <div class="input-group">
+                <label for="wishlistYear">Target</label>
+                <input type="number" id="wishlistYear" required>
+            </div>
+
+            <div class="input-inline">
+                <label for="wishlistIsDone">Sudah Terwujud</label>
+                <input type="checkbox" id="wishlistIsDone">
+            </div>
+
+            <button type="submit" id="wishlistSubmit" class="btn-submit">
+                Tambahkan ke <span>Wishlist</span>
+            </button>
+        </form>
+    </section>
+
+    <section class="search-section card">
+        <h2>Cari Wishlist</h2>
+
+        <form id="searchWishlist">
+            <div class="input-group">
+                <label for="searchWishlistTitle">Wishlist</label>
+                <input type="text" id="searchWishlistTitle">
+            </div>
+            <button type="submit" class="btn-search">Cari</button>
+        </form>
+    </section>
+
+    <div class="wishlist-container">
+
+        <section class="wishlist-section card">
+            <h2>Belum Terwujud</h2>
+            <div id="unfinishedWishlistList" class="wishlist-list"></div>
+        </section>
+
+        <section class="wishlist-section card">
+            <h2>Sudah Terwujud</h2>
+            <div id="finishedWishlistList" class="wishlist-list"></div>
+        </section>
+
+    </div>
+
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
